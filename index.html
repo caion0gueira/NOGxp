@@ -308,6 +308,38 @@
   </div>
 </div>
 
+<!-- LIXEIRA -->
+<div class="win" id="win-lixeira" style="width:380px;height:320px">
+  <div class="titlebar">
+    <div class="titlebar-left"><span class="trico">🗑️</span>lixeira.exe</div>
+    <div class="tb-btns">
+      <button class="tb-btn tb-min" data-act="min" data-wid="lixeira">_</button>
+      <button class="tb-btn tb-max" data-act="max" data-wid="lixeira">□</button>
+      <button class="tb-btn tb-close" data-act="close" data-wid="lixeira">✕</button>
+    </div>
+  </div>
+  <div class="menubar"><span>Arquivo</span><span>Editar</span><span>Exibir</span></div>
+  <div class="wbody">
+    <div class="xp-h">🗑️ Lixeira</div>
+    <div style="text-align: center; padding: 20px; color: #666;">
+      <div style="font-size: 48px; margin-bottom: 12px;">🗑️</div>
+      <div style="font-size: 14px; font-weight: 700; margin-bottom: 8px; color: #0a246a;">Lixeira Vazia</div>
+      <div style="font-size: 11px; line-height: 1.6;">
+        Nenhum arquivo deletado.<br><br>
+        Só tem código limpo e vibes aqui! 🚀<br>
+        Sem bugs, sem lixo, só qualidade.
+      </div>
+    </div>
+    <div style="margin-top: 16px; padding: 0 10px;">
+      <div class="card" style="background: #f0f8ff; border-color: #c0d8f8;">
+        <div class="ct" style="color: #0a6a24;">💡 Dica</div>
+        <div class="cd">Erros são features em desenvolvimento! 😄</div>
+      </div>
+    </div>
+  </div>
+  <div class="statusbar"><span class="sp">0 objetos</span><span>Vazio</span></div>
+</div>
+
 <!-- NÃO ABRIR -->
 <div class="win" id="win-spam" style="width:320px;height:380px">
   <div class="titlebar">
@@ -356,7 +388,7 @@
       <div class="sm-item" onclick="openWin('contato');closeStart()"><span class="sm-ico">📟</span> Contato</div>
       <div class="sm-item" onclick="openWin('redes');closeStart()"><span class="sm-ico">📡</span> Redes</div>
       <div class="sm-sep"></div>
-      <div class="sm-item" onclick="alert('🗑️ Lixeira vazia!\nSó tem código e vibe aqui.')"><span class="sm-ico">🗑️</span> Lixeira</div>
+      <div class="sm-item" onclick="openWin('lixeira');closeStart()"><span class="sm-ico">🗑️</span> Lixeira</div>
     </div>
   </div>
   <div class="sm-foot">

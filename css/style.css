@@ -320,8 +320,8 @@ html,body{width:100%;height:100%;overflow:hidden;background:#000;
 .xlink{color:#316ac5;font-size:10px;flex-shrink:0;}
 
 /* Galeria */
-/* Grade de imagens/vídeos com 4 colunas */
-.galgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;}
+/* Grade de imagens/vídeos com 4 colunas em desktop, 3 em tablet, 2 em mobile */
+.galgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(4px,2vw,8px);}
 /* Item individual da galeria com aspecto quadrado */
 .galitem{
   /* Quadrado, borda, arredondado, flex para centralizar conteúdo */
@@ -455,7 +455,7 @@ html,body{width:100%;height:100%;overflow:hidden;background:#000;
 
 /* D-Pad snake */
 /* Grade de controles direcionais (setas) para Snake no mobile */
-#dpad{display:grid;grid-template-columns:repeat(3,40px);grid-template-rows:repeat(2,40px);gap:3px;}
+#dpad{display:grid;grid-template-columns:repeat(3,clamp(40px,12vw,50px));grid-template-rows:repeat(2,clamp(40px,12vw,50px));gap:clamp(2px,1vw,4px);}
 
 /* Campo Minado */
 /* Cabeçalho do jogo com contador de bandeiras e botão de reset */
@@ -516,15 +516,45 @@ html,body{width:100%;height:100%;overflow:hidden;background:#000;
 /* ── RESPONSIVO MOBILE ── */
 /* Ajustes para telas pequenas (até 520px de largura) */
 @media(max-width:520px){
-  .icon{width:62px;}
-  .icon-img{font-size:28px;}
+  .icon{width:clamp(60px,15vw,80px);}
+  .icon-img{font-size:clamp(24px,6vw,36px);}
   #startmenu{width:100%; overflow-x:auto;}
   .sm-body{flex-direction:row;}
   .sm-L{min-width:180px;}
   .sm-R{min-width:150px;}
-  .galgrid{grid-template-columns:repeat(3,1fr);}
+  .galgrid{grid-template-columns:repeat(2,1fr);}
   .mine-lcd{font-size:16px;min-width:40px;}
   .mcell{width:28px;height:28px;}
+  .win{min-width:200px;max-width:95vw;}
+}
+
+/* ── RESPONSIVO TABLET ── */
+/* Ajustes para tablets (521px a 768px) */
+@media(min-width:521px) and (max-width:768px){
+  .icon{width:clamp(68px,14vw,80px);}
+  .icon-img{font-size:clamp(28px,5vw,36px);}
+  .galgrid{grid-template-columns:repeat(3,1fr);}
+  .mine-lcd{font-size:18px;min-width:45px;}
+  .mcell{width:26px;height:26px;}
+  .win{max-width:90vw;max-height:80vh;}
+  #startmenu{max-width:320px;}
+  #dpad{grid-template-columns:repeat(3,clamp(45px,11vw,55px));grid-template-rows:repeat(2,clamp(45px,11vw,55px));}
+}
+
+/* ── RESPONSIVO LANDSCAPE ── */
+/* Ajustes para modo landscape em mobile */
+@media(max-height:500px){
+  .win{max-height:calc(100vh - 45px);}
+  .icon-lbl{font-size:9px;}
+  .wbody{padding:6px;}
+  .galgrid{gap:clamp(2px,1vw,4px);}
+}
+
+/* ── RESPONSIVO DESKTOP GRANDE ── */
+/* Ajustes para telas >= 1024px */
+@media(min-width:1025px){
+  .galgrid{grid-template-columns:repeat(4,1fr);}
+  .icon{width:clamp(70px,8vw,90px);}
 }
 
 /* ── VIRUS POPUP ── */

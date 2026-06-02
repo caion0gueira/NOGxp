@@ -3,7 +3,7 @@
    UTILITÁRIOS
 ================================================================ */
 const $  = id => document.getElementById(id);
-const isMobile = () => window.innerWidth <= 600 || ('ontouchstart' in window);
+const isMobile = () => window.innerWidth <= 768 || ('ontouchstart' in window);
 function playClick(){
   try {
     const sfx = $('sfx-click');
@@ -90,6 +90,7 @@ const WIN_META = [
   {id:'contato',     lbl:'📟 Contato'},
   {id:'snake',       lbl:'🐍 Snake'},
   {id:'minesweeper', lbl:'💣 Campo Minado'},
+  {id:'lixeira',     lbl:'🗑️ Lixeira'},
   {id:'spam',        lbl:'📁 NÃO_ABRIR'},
 ];
 
@@ -129,7 +130,8 @@ function closeWin(id){
   if(id === 'minesweeper') mClearTimer();
   if(id === 'viewer'){                                        
     const vid = $('viewer-content').querySelector('video');  
-    if(vid){ vid.pause(); vid.src = ''; }                    
+    if(vid){ vid.pause(); vid.src = ''; }
+    stopGalAudio();  // Para todos os áudios da galeria ao fechar
   }  
   updateTB();
   
