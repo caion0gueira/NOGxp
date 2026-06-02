@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"/>
+  <title>NOGxp — Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- BOOT -->
+<div id="boot">
+  <pre id="boot-text"></pre><span id="boot-cursor">▌</span>
+  <div id="boot-hint">▶ Toque ou pressione qualquer tecla para continuar</div>
+</div>
+
+<!-- DESKTOP -->
+<div id="desktop">
+  <div class="icon" data-win="sobre"> <span class="icon-img">🧑‍💻</span><span class="icon-lbl">sobre.exe</span></div>
+  <div class="icon" data-win="portfolio"> <span class="icon-img">💼</span><span class="icon-lbl">portfolio.exe</span></div>
+  <div class="icon" data-win="projetos"> <span class="icon-img">📁</span><span class="icon-lbl">projetos.exe</span></div>
+  <div class="icon" data-win="galeria"> <span class="icon-img">🖼️</span><span class="icon-lbl">galeria.exe</span></div>
+  <div class="icon" data-win="redes"> <span class="icon-img">📡</span><span class="icon-lbl">redes.exe</span></div>
+  <div class="icon" data-win="snake"> <span class="icon-img">🐍</span><span class="icon-lbl">cobrinha.exe</span></div>
+  <div class="icon" data-win="minesweeper"> <span class="icon-img">💣</span><span class="icon-lbl">campo_minado</span></div>
+  <div class="icon" data-win="spam"> <span class="icon-img">📁</span><span class="icon-lbl">NÃO_ABRA.exe</span></div>
+  <!--  <div class="icon" data-win="contato"><span class="icon-img">📟</span><span class="icon-lbl">contato.bat</span></div>-->
+
+
+</div>
+
+<!-- ── JANELAS ── -->
+
+<!-- SOBRE -->
+<div class="win" id="win-sobre" style="width:400px;height:395px">
+  <div class="titlebar">
+    <div class="titlebar-left"><span class="trico">🧑‍💻</span>sobre.exe</div>
+    <div class="tb-btns">
+      <button class="tb-btn tb-min" data-act="min" data-wid="sobre">_</button>
+      <button class="tb-btn tb-max" data-act="max" data-wid="sobre">□</button>
+      <button class="tb-btn tb-close" data-act="close" data-wid="sobre">✕</button>
+    </div>
+  </div>
+  <div class="menubar"><span>Arquivo</span><span>Editar</span><span>Ajuda</span></div>
+  <div class="wbody">
+    <div class="xp-h">👤 Quem sou eu?</div>
+    <div class="arow"><span class="ak">Nome:</span><span>Caio Nogueira</span></div>
+    <div class="arow"><span class="ak">Localização:</span><span>Duque de Caxias, RJ</span></div>
+    <div class="arow"><span class="ak">Curso:</span><span>ADS — Faculdade Senac RJ</span></div>
+    <div class="arow"><span class="ak">Função extra:</span><span>Monitor de Front-End I</span></div>
+    <div class="arow"><span class="ak">Idiomas:</span><span>Faveles (Main Language) · Inglês Básico (The book is on the table, mas o resto a gente desenrola)</span></div>
+    <div class="arow"><span class="ak">Hobbies:</span><span>Rolezin de Skate e Motoca · Trollar no Overwatch</span></div>
+    <div class="arow"><span class="ak">Status:</span><span>🔍 Buscando 1° emprego em tech</span></div>
+    <br>
+    <div class="xp-h">⚙️ Skills</div>
+    <div class="sk-list">
+      <div class="sk-row"><span class="sk-name">HTML/CSS</span><div class="sbar"><div class="sbar-f" style="width:80%"></div></div><span class="sk-pct">80%</span></div>
+      <div class="sk-row"><span class="sk-name">JavaScript</span><div class="sbar"><div class="sbar-f" style="width:50%"></div></div><span class="sk-pct">50%</span></div>
+      <div class="sk-row"><span class="sk-name">Python</span><div class="sbar"><div class="sbar-f" style="width:40%"></div></div><span class="sk-pct">40%</span></div>
+      <div class="sk-row"><span class="sk-name">Git</span><div class="sbar"><div class="sbar-f" style="width:35%"></div></div><span class="sk-pct">35%</span></div>
+      <div class="sk-row"><span class="sk-name">Skate 🛹</span><div class="sbar"><div class="sbar-f sbar-sk" style="width:99%"></div></div><span class="sk-pct">99%</span></div>
+    </div>
+    <div class="quote">"De Caxias e tentando ir pro mundo — um commit de cada vez." 🚀<br>Com grande poderes vem grande responsabilidades.</div>
+  </div>
+  <div class="statusbar"><span class="sp">Nog Corp.</span><span>Duque de Caxias, RJ</span></div>
+</div>
+
+<!-- PORTFOLIO -->
+<div class="win" id="win-portfolio" style="width:440px;height:430px">
+  <div class="titlebar">
+    <div class="titlebar-left"><span class="trico">💼</span>portfolio.exe</div>
+    <div class="tb-btns">
+      <button class="tb-btn tb-min" data-act="min" data-wid="portfolio">_</button>
+      <button class="tb-btn tb-max" data-act="max" data-wid="portfolio">□</button>
+      <button class="tb-btn tb-close" data-act="close" data-wid="portfolio">✕</button>
+    </div>
+  </div>
+  <div class="menubar"><span>Arquivo</span><span>Editar</span><span>Ajuda</span></div>
+  <div class="wbody">
+    <div class="xp-h">💼 Projetos em destaque</div>
+    <div class="card"><div class="ct">🕷️ Spider-Man Compilation Site</div><div class="cd">Site temático do Homem-Aranha com HTML, CSS e JS. Integração com Marvel API em andamento.</div><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Marvel API</span></div></div>
+    <div class="card"><div class="ct">🖥️ Portfolio XP (este site!)</div><div class="cd">Portfólio interativo estilo Windows XP. Janelas arrastáveis, taskbar, jogos — HTML/CSS/JS puro.</div><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">UI Design</span></div></div>
+    <div class="card"><div class="ct">🐍 Exercícios Python — ADS Senac</div><div class="cd">Exercícios cobrindo aritmética, f-strings, tipos, lógica condicional e módulo math.</div><div class="tags"><span class="tag">Python</span><span class="tag">Lógica</span><span class="tag">ADS</span></div></div>
+    <div class="card"><div class="ct">📱 Guia de Sobrevivência do Turista</div><div class="cd">App mobile conceito — projeto em grupo. Requisitos funcionais e não-funcionais completos.</div><div class="tags"><span class="tag">Mobile</span><span class="tag">Requisitos</span><span class="tag">Grupo</span></div></div>
+    <div class="card card-d"><div class="ct" style="color:#aaa">✨ Em construção...</div><div class="cd">Mais projetos chegando. Fica de olho!</div></div>
+  </div>
+  <div class="statusbar"><span class="sp">5 projetos</span><span>Atualizado: 2026</span></div>
+</div>
+
+<!-- PROJETOS -->
+<div class="win" id="win-projetos" style="width:380px;height:300px">
+  <div class="titlebar">
+    <div class="titlebar-left"><span class="trico">📁</span>projetos.exe</div>
+    <div class="tb-btns">
+      <button class="tb-btn tb-min" data-act="min" data-wid="projetos">_</button>
+      <button class="tb-btn tb-max" data-act="max" data-wid="projetos">□</button>
+      <button class="tb-btn tb-close" data-act="close" data-wid="projetos">✕</button>
+    </div>
+  </div>
+  <div class="menubar"><span>Arquivo</span><span>Editar</span><span>Favoritos</span></div>
+  <div class="addrbar">📍 C:\Users\Caio\GitHub\</div>
+  <div class="wbody">
+    <div class="xitem" onclick="window.open('https://github.com','_blank')"><span style="font-size:18px">🕷️</span><div style="flex:1"><div style="font-weight:700">spiderman-site</div><div class="xsub">HTML · CSS · JS — Marvel Fan Project</div></div><span class="xlink">→ GitHub</span></div>
+    <div class="xitem" onclick="window.open('https://github.com','_blank')"><span style="font-size:18px">🖥️</span><div style="flex:1"><div style="font-weight:700">portfolio-xp</div><div class="xsub">HTML · CSS · JS — Este portfólio</div></div><span class="xlink">→ GitHub</span></div>
+    <div class="xitem" onclick="window.open('https://github.com','_blank')"><span style="font-size:18px">🐍</span><div style="flex:1"><div style="font-weight:700">python-exercicios-ads</div><div class="xsub">Python — Exercícios ADS Senac RJ</div></div><span class="xlink">→ GitHub</span></div>
+    <div class="xitem" onclick="window.open('https://github.com','_blank')"><span style="font-size:18px">📱</span><div style="flex:1"><div style="font-weight:700">guia-turista-app</div><div class="xsub">Mobile Concept — Requisitos</div></div><span class="xlink">→ GitHub</span></div>
+    <div class="tip" style="padding:4px 8px">💡 Substitua os links pelo seu GitHub real!</div>
+  </div>
+  <div class="statusbar"><span class="sp">4 objetos</span><span>github.com/seu-usuario</span></div>
+</div>
+
+<!-- GALERIA -->
+<div class="win" id="win-galeria" style="width:420px;height:400px">
+  <div class="titlebar">
+    <div class="titlebar-left"><span class="trico">🖼️</span>galeria.exe — Fotos &amp; Vídeos</div>
+    <div class="tb-btns">
+      <button class="tb-btn tb-min" data-act="min" data-wid="galeria">_</button>
+      <button class="tb-btn tb-max" data-act="max" data-wid="galeria">□</button>
+      <button class="tb-btn tb-close" data-act="close" data-wid="galeria">✕</button>
+    </div>
+  </div>
+  <div class="menubar"><span>Arquivo</span><span>Exibir</span><span>Ajuda</span></div>
+  <div class="addrbar">📁 C:\Users\Caio\media\</div>
+  <div class="wbody">
+
+    <!-- ============================================================
+      FOTOS E VIDEOS
+    ============================================================ -->
+
+    <div class="galgrid" id="gal-grid">
+
+      <div class="galitem" onclick="galOpen(0)">
+        <span style="font-size:30px"></span>
+        <img src="imgs/miranha.jpeg" class="gal-img" alt="skate">
+        <audio src="audios/sou-o-homem-aranha-esquisito-ne.mp3" preload="auto"></audio>
+        <span class="gallbl">miranha</span>
+      </div>
+
+      <!-- SLOT 2 — FOTO -->
+      <div class="galitem" onclick="galOpen(1)">
+        <img src="imgs/maico.jpeg" alt="">
+        <audio src="audios/wow_8.mp3" preload=""></audio>
+        <span class="gallbl">Annie_are_you_okey?</span>
+      </div>
+
+      <!-- SLOT 3 — FOTO -->
+      <div class="galitem" onclick="galOpen(2)">
+        <video src="videos/WhatsApp Video 2026-05-11 at 15.59.49.mp4"></video>
+        <span class="gallbl">setup_caxias</span>
+      </div>
+
+      <!-- SLOT 4 — VÍDEO: troque o emoji e src pelo seu vídeo -->
+      <div class="galitem gal-video" onclick="galOpen(3)">
+        <video src="videos/WhatsApp Video 2026-05-11 at 15.59.53.mp4"></video>
+        <span class="gallbl">video_trick</span>
+      </div>
+
+      <!-- SLOT 5 — FOTO -->
+      <div class="galitem" onclick="galOpen(4)">
+        <span style="font-size:30px">🏙️</span>
+        <!-- <img src="media/caxias.jpg" class="gal-img" alt="caxias"> -->
+        <span class="gallbl">duque_caxias</span>
+      </div>
+
+      <!-- SLOT 6 — FOTO -->
+      <div class="galitem" onclick="galOpen(5)">
+        <span style="font-size:30px">👨‍🏫</span>
+        <!-- <img src="media/monitor.jpg" class="gal-img" alt="monitor"> -->
+        <span class="gallbl">monitor_senac</span>
+      </div>
+
+      <!-- SLOT 7 — VÍDEO -->
+      <div class="galitem gal-video" onclick="galOpen(6)">
+        <span style="font-size:30px">🎥</span>
+        <!-- <video src="media/sessao.mp4" class="gal-img" muted playsinline preload="metadata"></video> -->
+        <span class="gallbl">sessao_skate</span>
+      </div>
+
+      <!-- SLOT 8 — livre para adicionar -->
+      <div class="galitem" onclick="galOpen(7)">
+        <span style="font-size:30px">🤙</span>
+        <!-- <img src="media/foto8.jpg" class="gal-img" alt="foto"> -->
+        <span class="gallbl">kickflip_ok</span>
+      </div>
+
+    </div><!-- /galgrid -->
+
+    <div class="tip" style="text-align:center;margin-top:8px">
+      📸 Clique para ampliar · 🎬 = vídeo · Edite os slots no HTML
+    </div>
+  </div>
+  <div class="statusbar"><span class="sp">8 itens</span><span>C:\Users\Caio\media\</span></div>
+</div>
+
+<!-- VISUALIZADOR DE IMAGENS -->
+<div class="win" id="win-viewer" style="width:520px;height:460px;">
+  <div class="titlebar">
+    <div class="titlebar-left"><span class="trico">🖼️</span><span id="viewer-title">Visualizador de Imagens</span></div>
+    <div class="tb-btns">
+      <button class="tb-btn tb-min" data-act="min" data-wid="viewer">_</button>
+      <button class="tb-btn tb-max" data-act="max" data-wid="viewer">□</button>
+      <button class="tb-btn tb-close" data-act="close" data-wid="viewer">✕</button>
+    </div>
+  </div>
+  <div class="viewer-bar">
+    <button class="xp-btn" onclick="galNav(-1)">◄ Prev</button>
+    <button class="xp-btn" onclick="galNav(1)">Next ►</button>
+    <div style="flex:1"></div>
+  </div>
+  <div class="viewer-body">
+    <div id="viewer-content"></div>
+  </div>
+  <div class="statusbar">
+    <span id="viewer-status">—</span>
+    <span id="viewer-count">—</span>
+  </div>
+</div>
+
+<!-- REDES -->
+<div class="win" id="win-redes" style="width:300px;height:295px">
+  <div class="titlebar">
+    <div class="titlebar-left"><span class="trico">📡</span>redes.exe</div>
+    <div class="tb-btns">
+      <button class="tb-btn tb-min" data-act="min" data-wid="redes">_</button>
+      <button class="tb-btn tb-max" data-act="max" data-wid="redes">□</button>
+      <button class="tb-btn tb-close" data-act="close" data-wid="redes">✕</button>
+    </div>
+  </div>
+  <div class="menubar"><span>Arquivo</span><span>Favoritos</span></div>
+  <div class="wbody">
+    <div class="xp-h">📡 Redes Sociais</div>
+    <div class="socitem" onclick="window.open('https://instagram.com/caion0gueira','_blank')"><span class="socico">📸</span><div><div class="socname">@caion0gueira</div><div class="socsub">Instagram · Segue lá, vê meu rolé cansado de skate</div></div></div>
+    <div class="socitem" onclick="window.open('https://github.com/caion0gueira','_blank')"><span class="socico">🐙</span><div><div class="socname">github/caion0gueira</div><div class="socsub">Ta feio ainda mas vai melhorar</div></div></div>
+    <div class="socitem" onclick="window.open('https://linkedin.com','_blank')"><span class="socico">💼</span><div><div class="socname">linkedin/in/seu-usuario</div><div class="socsub">Perfil profissional · ADS & Dev</div></div></div>
+    <div class="socitem" onclick="window.open('https://wa.me/5521974146757','_blank')"><span class="socico">💬</span><div><div class="socname">WhatsApp</div><div class="socsub">Se for pra fazer site nem chama</div></div></div>
+    <div class="tip">💡 Substitua os @handles pelos seus reais!</div>
+  </div>
+</div>
+
+<!-- CONTATO / TERMINAL -->
+<div class="win" id="win-contato" style="width:460px;height:340px">
+  <div class="titlebar">
+    <div class="titlebar-left"><span class="trico">📟</span>contato.bat</div>
+    <div class="tb-btns">
+      <button class="tb-btn tb-min" data-act="min" data-wid="contato">_</button>
+      <button class="tb-btn tb-max" data-act="max" data-wid="contato">□</button>
+      <button class="tb-btn tb-close" data-act="close" data-wid="contato">✕</button>
+    </div>
+  </div>
+  <div class="term-wrap">
+    <div class="term-out" id="term-out"></div>
+    <div class="term-in">
+      <span class="tprompt">C:\Caio&gt;</span>
+      <input class="tinput" id="term-in" type="text" autocomplete="off" spellcheck="false" inputmode="text" placeholder="comando (help)…"/>
+    </div>
+  </div>
+</div>
+
+<!-- SNAKE -->
+<div class="win" id="win-snake" style="width:340px;height:420px">
+  <div class="titlebar">
+    <div class="titlebar-left"><span class="trico">🐍</span>cobrinha.exe</div>
+    <div class="tb-btns">
+      <button class="tb-btn tb-min" data-act="min" data-wid="snake">_</button>
+      <button class="tb-btn tb-max" data-act="max" data-wid="snake">□</button>
+      <button class="tb-btn tb-close" data-act="close" data-wid="snake">✕</button>
+    </div>
+  </div>
+  <div class="menubar"><span>Jogo</span><span>Ajuda</span></div>
+  <div class="wbody gbody">
+    <div class="ginfo"><span>Score: <b id="s-score">0</b></span><span>Recorde: <b id="s-best">0</b></span></div>
+    <canvas id="snake-canvas" width="300" height="270"></canvas>
+    <div class="gbtns">
+      <button class="xp-btn" onclick="snakeStart()">▶ Iniciar</button>
+      <button class="xp-btn" onclick="snakeStop()">⏹ Parar</button>
+    </div>
+    <div id="dpad">
+      <div></div>
+      <button class="xp-btn" style="width:40px;height:40px;padding:0;font-size:18px" onclick="sDirBtn('up')">↑</button>
+      <div></div>
+      <button class="xp-btn" style="width:40px;height:40px;padding:0;font-size:18px" onclick="sDirBtn('left')">←</button>
+      <button class="xp-btn" style="width:40px;height:40px;padding:0;font-size:18px" onclick="sDirBtn('down')">↓</button>
+      <button class="xp-btn" style="width:40px;height:40px;padding:0;font-size:18px" onclick="sDirBtn('right')">→</button>
+    </div>
+    <div class="ghint">Teclado ↑↓←→ · Mobile: dpad ou deslize no canvas</div>
+  </div>
+</div>
+
+<!-- CAMPO MINADO -->
+<div class="win" id="win-minesweeper" style="width:330px;height:390px">
+  <div class="titlebar">
+    <div class="titlebar-left"><span class="trico">💣</span>campo_minado.exe</div>
+    <div class="tb-btns">
+      <button class="tb-btn tb-min" data-act="min" data-wid="minesweeper">_</button>
+      <button class="tb-btn tb-max" data-act="max" data-wid="minesweeper">□</button>
+      <button class="tb-btn tb-close" data-act="close" data-wid="minesweeper">✕</button>
+    </div>
+  </div>
+  <div class="menubar"><span>Jogo</span><span>Ajuda</span></div>
+  <div class="wbody gbody">
+    <div class="mine-hdr">
+      <div class="mine-lcd" id="m-mines">010</div>
+      <button class="mine-smile" id="m-smile" onclick="mReset()">🙂</button>
+      <div class="mine-lcd" id="m-timer">000</div>
+    </div>
+    <div class="mine-wrap"><div id="mine-board"></div></div>
+    <div class="ghint">Clique: revelar · Direito / Toque longo: 🚩 bandeira</div>
+  </div>
+</div>
+
+<!-- NÃO ABRIR -->
+<div class="win" id="win-spam" style="width:320px;height:380px">
+  <div class="titlebar">
+    <div class="titlebar-left"><span class="trico">📁</span>NÃO_ABRIR.exe</div>
+    <div class="tb-btns">
+      <button class="tb-btn tb-min" data-act="min" data-wid="spam">_</button>
+      <button class="tb-btn tb-max" data-act="max" data-wid="spam">□</button>
+      <button class="tb-btn tb-close" data-act="close" data-wid="spam">✕</button>
+    </div>
+  </div>
+  <div class="wbody" style="padding:0;overflow:hidden;height:100%;display:flex;align-items:center;justify-content:center;background:#000">
+    <img id="spam-img" src="imgs/susto.jpg" alt=""
+         style="width:100%;height:100%;object-fit:cover;display:block;">
+    <audio id="spam-audio" src="audios/sustoemmi.mp3" preload="auto"></audio>
+    <p style="position:absolute;bottom:12px;color:#fff;font-size:14px;font-weight:700;
+            text-shadow:2px 2px 4px #000;letter-spacing:1px;">
+    Falei para não abrir 😈
+  </p>
+  </div>
+</div>
+
+<!-- TASKBAR -->
+<div id="taskbar">
+  <button id="start-btn" onclick="toggleStart(event)"><span style="font-size:20px">🪟</span> Iniciar</button>
+  <div id="tb-wins"></div>
+  <div id="tray">🔊 <span id="clock">00:00</span></div>
+</div>
+
+<!-- MENU INICIAR -->
+<div id="startmenu">
+  <div class="sm-head">
+    <div class="sm-av">🧑‍💻</div>
+    <div><div class="sm-name">Caio</div><div class="sm-sub">mas levanto rs</div></div>
+  </div>
+  <div class="sm-body">
+    <div class="sm-L">
+      <div class="sm-item" onclick="openWin('portfolio');closeStart()"><span class="sm-ico">💼</span><div><div>portfolio.exe</div><div class="sm-sub2">Meus projetos</div></div></div>
+      <div class="sm-item" onclick="openWin('projetos');closeStart()"><span class="sm-ico">📁</span><div><div>projetos.exe</div><div class="sm-sub2">GitHub & código</div></div></div>
+      <div class="sm-item" onclick="openWin('galeria');closeStart()"><span class="sm-ico">🖼️</span><div><div>galeria.exe</div><div class="sm-sub2">Minhas fotos</div></div></div>
+      <div class="sm-sep"></div>
+      <div class="sm-item" onclick="openWin('snake');closeStart()"><span class="sm-ico">🐍</span><div><div>snake.exe</div><div class="sm-sub2">Jogo da cobrinha</div></div></div>
+      <div class="sm-item" onclick="openWin('minesweeper');closeStart()"><span class="sm-ico">💣</span><div><div>campo_minado.exe</div><div class="sm-sub2">Campo Minado</div></div></div>
+    </div>
+    <div class="sm-R">
+      <div class="sm-item" onclick="openWin('sobre');closeStart()"><span class="sm-ico">🧑‍💻</span> Sobre Mim</div>
+      <div class="sm-item" onclick="openWin('contato');closeStart()"><span class="sm-ico">📟</span> Contato</div>
+      <div class="sm-item" onclick="openWin('redes');closeStart()"><span class="sm-ico">📡</span> Redes</div>
+      <div class="sm-sep"></div>
+      <div class="sm-item" onclick="alert('🗑️ Lixeira vazia!\nSó tem código e vibe aqui.')"><span class="sm-ico">🗑️</span> Lixeira</div>
+    </div>
+  </div>
+  <div class="sm-foot">
+    <div class="sm-fb" onclick="alert('Muito Obrigado pela sua visita!!! Espero que tenha gostado do site 🤙\nNog Corp/ © 2026')">⏻ Desligar</div>
+    <div class="sm-fb" onclick="location.reload()">🔁 Reiniciar</div>
+  </div>
+</div>
+
+<!-- ── VIRUS POPUP ── -->
+<div id="virus-popup">
+  <div class="vtitle">
+    <div class="vtitle-left"><span>💥</span><span>⚠ CONTEUDO EXCLUSIVO ⚠</span></div>
+    <div class="vtitle-btns">
+      <button class="vbtn vbtn-min" onclick="virusClose()">_</button>
+      <button class="vbtn vbtn-cls" onclick="virusClose()">✕</button>
+    </div>
+  </div>
+  <div class="vbanner">🎉 PARABÉNS!! Você é o visitante número 1.000.000 🎉</div>
+  <div class="vhero" style="position:relative; padding:0; overflow:hidden; height:400px;">
+  <img src="imgs/spam.jpeg" alt="Caio"
+       style="width:100%; height:100%; object-fit:cover; display:block;">
+  <div class="vhero-tags" style="position:absolute; top:8px; left:8px; right:8px; display:flex; justify-content:space-between;">
+    <div class="vhero-tag">🔥 HOT 🔥</div>
+    <div class="vhero-tag">🔥 BOM & NOVO 🔥</div>
+  </div>
+</div>
+  <div class="vcopy">
+    <h3>🏆 DEV PROCURANDO 1° EMPREGO<br>NA SUA REGIÃO!! 🏆</h3>
+    <ul>
+      <li><b>1 DEV REAL</b> disponível AGORA em Duque de Caxias!!</li>
+      <li>Domina <b>HTML · CSS · JS · Python</b> sem enrolação!!</li>
+      <li>Monitor de Front-End no Senac e tá <b>VOANDO</b>!! 🎓</li>
+      <li>Anda de skate E faz <b>código limpo</b> ao mesmo tempo!!</li>
+      <li>AVISO: essa vaga NÃO vai durar pra sempre!!</li>
+    </ul>
+    <div class="vcta" onclick="virusClose(); openWin('contato')">
+      🚀 💼 CONTRATAR AGORA!! GRÁTIS!! 💼 🚀
+    </div>
+    <div class="vfoot">* Sem CARTÃO, SÓ VIBES. E ESPERO QUE ISSO NÃO SEJA UM VIRUS DE VERDADE</div>
+  </div>
+</div>
+
+<audio id="desktop-audio" src="audios/windows-xp-startup.mp3"></audio>
+<audio id="sfx-click" src="audios/clickmouse.mp3" preload="auto"></audio>
+<script src="js/app.js"></script>
+<script src="js/miniweeper.js"></script>
+<script src="js/snake.js"></script>
+
+</body>
+</html>
